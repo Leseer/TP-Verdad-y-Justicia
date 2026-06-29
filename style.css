@@ -1,0 +1,273 @@
+:root {
+    --principal: #2c3e50;
+    --acento: #3498db;
+    --acento-verde: #27ae60;
+    --fondo: #f4f4f4;
+    --blanco: #ffffff;
+    --texto: #333333;
+    --borde: #e0e0e0;
+    --error: #e74c3c;
+}
+
+/* Empieza el body */
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+/* Termina el body */
+
+/* Empieza el nav */
+.barra-navegacion {
+    background-color: var(--blanco);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--borde);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: var(--principal);
+    letter-spacing: -0.5px;
+}
+
+.enlaces-nav {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.enlaces-nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.enlaces-nav a:hover {
+    color: var(--acento);
+}
+/* Termina el nav */
+
+/* Empieza el hero */
+.hero {
+    position: relative;
+    min-height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                      url('https://aduba.org.ar/wp-content/uploads/2026/03/1080x720-24MARZO-50AmEMORIA-1024x683.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #000000;
+    color: var(--blanco);
+}
+.contenedor-hero { max-width: 750px; }
+
+.btn-principal {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: var(--acento);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+/* Termina el hero */
+
+/* Empieza la linea de tiempo */
+.linea-de-tiempo { padding: 40px 20px; max-width: 1200px; margin: 0 auto; }
+.caja-hitos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+.hito { background: var(--blanco); padding: 20px; border-radius: 8px; border-top: 5px solid var(--acento); box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.hito h3 { margin-top: 0; color: var(--principal); }
+/* Termina la linea de tiempo */
+
+/* Empieza el contexto historico */
+.contenedor-principal {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: var(--blanco);
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cabecera-contexto h1 {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--principal);
+}
+
+.bloque-texto { margin-bottom: 40px; }
+.bloque-texto h2 { color: var(--principal); margin-bottom: 15px; }
+.bloque-texto p { margin-bottom: 20px; text-align: left; }
+/* Termina el contexto historico */
+
+/* Empieza el footer */
+.pie-pagina {
+    text-align: center;
+    padding: 40px;
+    color: var(--texto);
+    font-weight: bold;
+}
+/* Termina el footer */
+
+/* Empieza el buscador de testimonios */
+.seccion-busqueda { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+.campo-busqueda { width: 100%; padding: 15px 20px; border: 2px solid var(--borde); border-radius: 30px; outline: none; box-sizing: border-box; margin-bottom: 20px; }
+.grilla-testimonios { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 25px; }
+.tarjeta-testimonio { background: var(--blanco); border: 1px solid var(--borde); padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); font-style: italic; }
+/* Termina el buscador de testimonios */
+
+/* Empieza el contenedor interactivo */
+.contenedor-interactivo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+/* Termina el contenedor interactivo */
+
+/* Empieza el formulario */
+.form-container {
+    background-color: var(--blanco);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid var(--fondo); padding-bottom: 20px; }
+.form-header h2 { color: var(--principal); margin: 0 0 10px 0; font-size: 1.8rem; }
+.form-header p { color: #666; margin: 0; }
+.form-section { margin-bottom: 30px; }
+.form-section h3 { color: var(--principal); font-size: 1.2rem; border-left: 4px solid var(--acento-verde); padding-left: 10px; margin-bottom: 20px; }
+.form-group { margin-bottom: 20px; display: flex; flex-direction: column; }
+.form-row { display: flex; gap: 20px; }
+.form-row .form-group { flex: 1; }
+label { font-weight: 600; margin-bottom: 8px; font-size: 0.95rem; }
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], textarea {
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+textarea { resize: vertical; min-height: 100px; font-family: inherit; }
+
+input:focus, textarea:focus { border-color: var(--acento-verde); }
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--acento-verde);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.btn-submit:hover { background-color: #219653; }
+
+.error-message { color: var(--error); font-size: 0.85rem; margin-top: 5px; display: none; }
+input.invalid { border-color: var(--error) !important; background-color: #fdf2f2; }
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 600;
+    display: none;
+}
+/* Termina el formulario */
+
+/* Empieza el generador de tarjeta */
+.contenedor-generador {
+    background-color: var(--blanco);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.bloque-generador {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grupo-entrada {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vista-previa-tarjeta {
+    margin-top: 10px;
+}
+
+.vista-previa-tarjeta p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.tarjeta-render {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tarjeta-render p {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.tarjeta-render span {
+    display: block;
+    font-weight: bold;
+    color: var(--acento);
+}
+
+.tarjeta-render small {
+    display: block;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+/* Termina el generador de tarjeta */
+
+/* Empieza media queries */
+@media (max-width: 850px) {
+    .contenedor-interactivo { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .form-container { padding: 20px; }
+    .form-row { flex-direction: column; gap: 0; }
+}
+/* Termina media queries */
